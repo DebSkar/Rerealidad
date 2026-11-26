@@ -3,6 +3,7 @@
 
 **Repo:** [https://github.com/DebSkar/Rerealidad](https://github.com/DebSkar/Rerealidad)  
 **Demo:**  https://debskar.github.io/Rerealidad/
+### About: Experiencia que explora la identidad personal y colectiva y como estas forman la realidad.
 
 ## De qué se trata
 
